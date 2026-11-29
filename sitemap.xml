@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://man-massage.ch/blog/becken-bauch-und-atem.html</loc>
   </url>
@@ -77,6 +77,17 @@
   </url>
   <url>
     <loc>https://man-massage.ch/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://man-massage.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://man-massage.ch/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://man-massage.ch/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://man-massage.ch/sq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://man-massage.ch/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://man-massage.ch/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://man-massage.ch/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://man-massage.ch/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://man-massage.ch/sr/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://man-massage.ch/hr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://man-massage.ch/"/>
   </url>
   <url>
     <loc>https://man-massage.ch/en/kontakt.html</loc>
@@ -101,6 +112,17 @@
   </url>
   <url>
     <loc>https://man-massage.ch/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://man-massage.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://man-massage.ch/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://man-massage.ch/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://man-massage.ch/sq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://man-massage.ch/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://man-massage.ch/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://man-massage.ch/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://man-massage.ch/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://man-massage.ch/sr/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://man-massage.ch/hr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://man-massage.ch/"/>
   </url>
   <url>
     <loc>https://man-massage.ch/kontakt.html</loc>
@@ -122,26 +144,114 @@
   </url>
   <url>
     <loc>https://man-massage.ch/pl/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://man-massage.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://man-massage.ch/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://man-massage.ch/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://man-massage.ch/sq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://man-massage.ch/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://man-massage.ch/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://man-massage.ch/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://man-massage.ch/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://man-massage.ch/sr/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://man-massage.ch/hr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://man-massage.ch/"/>
   </url>
   <url>
     <loc>https://man-massage.ch/sq/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://man-massage.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://man-massage.ch/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://man-massage.ch/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://man-massage.ch/sq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://man-massage.ch/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://man-massage.ch/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://man-massage.ch/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://man-massage.ch/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://man-massage.ch/sr/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://man-massage.ch/hr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://man-massage.ch/"/>
   </url>
   <url>
     <loc>https://man-massage.ch/es/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://man-massage.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://man-massage.ch/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://man-massage.ch/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://man-massage.ch/sq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://man-massage.ch/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://man-massage.ch/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://man-massage.ch/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://man-massage.ch/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://man-massage.ch/sr/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://man-massage.ch/hr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://man-massage.ch/"/>
   </url>
   <url>
     <loc>https://man-massage.ch/it/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://man-massage.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://man-massage.ch/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://man-massage.ch/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://man-massage.ch/sq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://man-massage.ch/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://man-massage.ch/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://man-massage.ch/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://man-massage.ch/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://man-massage.ch/sr/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://man-massage.ch/hr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://man-massage.ch/"/>
   </url>
   <url>
     <loc>https://man-massage.ch/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://man-massage.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://man-massage.ch/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://man-massage.ch/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://man-massage.ch/sq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://man-massage.ch/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://man-massage.ch/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://man-massage.ch/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://man-massage.ch/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://man-massage.ch/sr/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://man-massage.ch/hr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://man-massage.ch/"/>
   </url>
   <url>
     <loc>https://man-massage.ch/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://man-massage.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://man-massage.ch/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://man-massage.ch/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://man-massage.ch/sq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://man-massage.ch/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://man-massage.ch/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://man-massage.ch/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://man-massage.ch/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://man-massage.ch/sr/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://man-massage.ch/hr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://man-massage.ch/"/>
   </url>
   <url>
     <loc>https://man-massage.ch/sr/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://man-massage.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://man-massage.ch/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://man-massage.ch/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://man-massage.ch/sq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://man-massage.ch/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://man-massage.ch/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://man-massage.ch/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://man-massage.ch/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://man-massage.ch/sr/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://man-massage.ch/hr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://man-massage.ch/"/>
   </url>
   <url>
     <loc>https://man-massage.ch/hr/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://man-massage.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://man-massage.ch/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://man-massage.ch/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://man-massage.ch/sq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://man-massage.ch/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://man-massage.ch/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://man-massage.ch/pt/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://man-massage.ch/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://man-massage.ch/sr/"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://man-massage.ch/hr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://man-massage.ch/"/>
   </url>
 </urlset>
