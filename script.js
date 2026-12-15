@@ -1,9 +1,10 @@
 document.querySelector('.menu')?.addEventListener('click',()=>{const n=document.querySelector('.links');n.classList.toggle('open');document.querySelector('.menu').setAttribute('aria-expanded',String(n.classList.contains('open')))});
 
 ;(()=>{
-if(!/^\/(?:index\.html|(?:en|el|es|fr|hr|hu|it|mk|pl|pt|sq|sr|tr|uk|nl|sk|cs)\/(?:index\.html)?)?$/.test(location.pathname))return;
+if(!/^\/(?:index\.html|(?:en|el|es|fr|hr|hu|it|mk|pl|pt|sq|sr|tr|uk|nl|sk|cs|ar)\/(?:index\.html)?)?$/.test(location.pathname))return;
 const id='G-MG6MJQL45Z', key='mm_analytics_choice_v1', lang=(document.documentElement.lang||'de').split('-')[0];
 const labels={
+ar:["إحصاءات الزوار الاختيارية","بموافقتك نستخدم Google Analytics لقياس عدد الزيارات والموقع التقريبي ولغة الصفحة. يمكنك الحجز دون الموافقة.","موافقة","رفض","إعدادات الإحصاءات","الخصوصية"],
 de:['Freiwillige Besucherstatistik','Mit deiner Zustimmung verwenden wir Google Analytics für Besucherzahlen, ungefähre Herkunft und Sprachversion. Die Buchung funktioniert auch ohne Zustimmung.','Zustimmen','Ablehnen','Analyse-Einstellungen','Datenschutz'],
 en:['Optional visitor statistics','With your permission we use Google Analytics for visitor counts, approximate location and language version. Booking works without consent.','Accept','Decline','Analytics settings','Privacy'],
 tr:['İsteğe bağlı ziyaretçi istatistikleri','Onayınızla ziyaretçi sayısı, yaklaşık konum ve dil sürümü için Google Analytics kullanıyoruz. Onay olmadan da rezervasyon yapabilirsiniz.','Kabul et','Reddet','Analiz ayarları','Gizlilik'],
