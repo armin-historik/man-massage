@@ -1,9 +1,10 @@
 document.querySelector('.menu')?.addEventListener('click',()=>{const n=document.querySelector('.links');n.classList.toggle('open');document.querySelector('.menu').setAttribute('aria-expanded',String(n.classList.contains('open')))});
 
 ;(()=>{
-if(!/^\/(?:index\.html|(?:en|el|es|fr|hr|hu|it|mk|pl|pt|sq|sr|tr|uk|nl|sk|cs|ar)\/(?:index\.html)?)?$/.test(location.pathname))return;
+if(!/^\/(?:index\.html|(?:en|el|es|fr|hr|hu|it|mk|pl|pt|sq|sr|tr|uk|nl|sk|cs|ar|zh)\/(?:index\.html)?)?$/.test(location.pathname))return;
 const id='G-MG6MJQL45Z', key='mm_analytics_choice_v1', lang=(document.documentElement.lang||'de').split('-')[0];
 const labels={
+zh:["可选的访客统计","经你同意后，我们使用 Google Analytics 统计访问次数、大致位置和页面语言。即使不同意，也可以预约。","同意","拒绝","统计设置","隐私政策"],
 ar:["إحصاءات الزوار الاختيارية","بموافقتك نستخدم Google Analytics لقياس عدد الزيارات والموقع التقريبي ولغة الصفحة. يمكنك الحجز دون الموافقة.","موافقة","رفض","إعدادات الإحصاءات","الخصوصية"],
 de:['Freiwillige Besucherstatistik','Mit deiner Zustimmung verwenden wir Google Analytics für Besucherzahlen, ungefähre Herkunft und Sprachversion. Die Buchung funktioniert auch ohne Zustimmung.','Zustimmen','Ablehnen','Analyse-Einstellungen','Datenschutz'],
 en:['Optional visitor statistics','With your permission we use Google Analytics for visitor counts, approximate location and language version. Booking works without consent.','Accept','Decline','Analytics settings','Privacy'],
