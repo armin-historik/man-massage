@@ -1,9 +1,11 @@
 document.querySelector('.menu')?.addEventListener('click',()=>{const n=document.querySelector('.links');n.classList.toggle('open');document.querySelector('.menu').setAttribute('aria-expanded',String(n.classList.contains('open')))});
 
 ;(()=>{
-if(!/^\/(?:index\.html|(?:en|el|es|fr|hr|hu|it|mk|pl|pt|sq|sr|tr|uk|nl|sk|cs|ar|zh|he|ru)\/(?:index\.html)?)?$/.test(location.pathname))return;
+if(!/^\/(?:index\.html|(?:en|el|es|fr|hr|hu|it|mk|pl|pt|sq|sr|tr|uk|nl|sk|cs|ar|zh|he|ru|ta|fa)\/(?:index\.html)?)?$/.test(location.pathname))return;
 const id='G-MG6MJQL45Z', key='mm_analytics_choice_v1', lang=(document.documentElement.lang||'de').split('-')[0];
 const labels={
+ta:["விருப்பத்திற்குரிய பார்வையாளர் புள்ளிவிவரங்கள்","உங்கள் ஒப்புதலுடன் பார்வையாளர் எண்ணிக்கை, தோராயமான இருப்பிடம் மற்றும் பக்கத்தின் மொழியை அறிய Google Analytics பயன்படுத்துகிறோம். ஒப்புதல் அளிக்காமலும் முன்பதிவு செய்யலாம்.","ஏற்கவும்","நிராகரிக்கவும்","புள்ளிவிவர அமைப்புகள்","தனியுரிமைக் கொள்கை"],
+fa:["آمار بازدید اختیاری","با رضایت شما از Google Analytics برای شمارش بازدیدها، موقعیت تقریبی و زبان صفحه استفاده می‌کنیم. بدون رضایت نیز می‌توانید وقت رزرو کنید.","پذیرفتن","رد کردن","تنظیمات آمار","حریم خصوصی"],
 ru:['Необязательная статистика посещений','С твоего согласия мы используем Google Analytics для подсчёта посещений, определения приблизительного местоположения и языка страницы. Записаться можно и без согласия.','Принять','Отклонить','Настройки статистики','Конфиденциальность'],
 he:['סטטיסטיקת ביקורים אופציונלית','בהסכמתך אנו משתמשים ב-Google Analytics למדידת מספר הביקורים, המיקום המשוער ושפת העמוד. ניתן לקבוע תור גם ללא הסכמה.','הסכמה','סירוב','הגדרות סטטיסטיקה','מדיניות פרטיות'],
 zh:["可选的访客统计","经你同意后，我们使用 Google Analytics 统计访问次数、大致位置和页面语言。即使不同意，也可以预约。","同意","拒绝","统计设置","隐私政策"],
